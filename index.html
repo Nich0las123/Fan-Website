@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WN Translations - Re:ZERO Web Novel Translations!</title>
+    <link rel="stylesheet" href="styles.css" />
+        <style>
+        body {
+            background-image: linear-gradient(rgba(255, 255, 255, 0.7), rgba(0, 0, 0, 0)), 
+            url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/549e9b77-4c90-4c7f-8d0e-772a4ba70576/d6ctqon-dd7e1ce9-c232-4723-a9e9-fd8c71608588.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi81NDllOWI3Ny00YzkwLTRjN2YtOGQwZS03NzJhNGJhNzA1NzYvZDZjdHFvbi1kZDdlMWNlOS1jMjMyLTQ3MjMtYTllOS1mZDhjNzE2MDg1ODguanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.HMzTunGU2b49P8yYgUl2xyDXQCc18QCl6pBxkJYoGq0');
+            /* Art by [arsenixc] ([https://www.deviantart.com/arsenixc / 
+            https://www.deviantart.com/arsenixc/art/Island-Day-384340055]) */
+            background-repeat: no-repeat, no-repeat;
+            background-size: cover, cover;
+            background-position: center, center;
+            background-attachment: fixed, fixed;
+            background-color: #cccccccc;
+            margin: 0;
+            height: auto;
+            min-height: 100vh;
+        }
+        body::after {
+            content: "";
+            display: block;
+            height: 1500px;
+        }
+        </style>
+        <style>
+    .title-card {
+      height: 69px;
+      display: block;
+      box-sizing: border-box;
+      padding: 0px;
+      width: 100%;
+      position: relative;
+      left: 0;
+      top: -1px;
+      background-color: rgba(255, 255, 255, 0.7);
+    }
+    .title-card h1 {
+      margin: 0;
+    }
+    </style>
+    <style>
+      .tab-buttons .tab-one.active {
+        font-weight: normal;
+      }
+      .tab-buttons {
+        display: flex;
+        border-bottom: none;
+        position: relative;
+        left: 0;
+        top: 0;
+      }
+      .tab-btn {
+        padding: 10px 20px;
+        cursor: pointer;
+        border: none;
+        background-color: transparent;
+        font-size: 16px;
+        outline: none;
+      }
+      .tab-btn:hover {
+        background-color: transparent;
+      }
+      .tab-btn.active {
+        border-bottom: none;
+        font-weight: bold;
+        color: #007bff;
+      }
+      .tab-content {
+        display: none;
+        padding: 20px;
+      }
+      .tab-content.active {
+        display: block;
+      }
+    </style>
+    <style>
+      .contents-link {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link2 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link3 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link4 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link5 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link6 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link7 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link8 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link9 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link10 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link11 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link12 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link13 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link14 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link15 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link16 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link17 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link18 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link19 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link20 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link21 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link22 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link23 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link24 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link25 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link26 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link27 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link28 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link29 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link30 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link31 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link32 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link33 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link34 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link35 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link36 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link37 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link38 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link39 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link40 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link41 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link42 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link43 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link44 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link45 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link46 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link47 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link48 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link49 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link50 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link51 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+      .contents-link52 {
+        display: inline-block;
+        position: relative;
+        left: -7px;
+        top: 0px;
+      }
+  </style>
+     <style>a:link {
+    color: rgba(118, 83, 184, 0.7);
+    background-color: transparent;
+    text-decoration: none;
+  }
+  a:visited {
+    color:rgba(118, 83, 184, 0.7);
+    background-color: transparent;
+    text-decoration: none;
+  }
+  a:hover {
+    color:rgba(118, 83, 184, 0.7);
+    background-color: transparent;
+    text-decoration: none;
+  }
+  a:active {
+    color:rgba(118, 83, 184, 0.7);
+    background-color: transparent;
+    text-decoration: none;
+  }
+  </style>
+  </head>
+  <body>
+    <style>
+      .tab-buttons .tab-one {
+        font-family: inherit;
+        color:rgba(0, 0, 0, 0.7);
+      }
+      .tab-buttons .tab-two {
+        color:rgba(0, 0, 0, 0.7);
+      }
+      .tab-buttons .tab-three {
+        color:rgba(0, 0, 0, 0.7);
+      }
+      .tab-buttons .tab-four {
+        color:rgba(0, 0, 0, 0.7);
+      }
+    </style>
+    <div class="tab-buttons">
+      <a class="tab-btn tab-one" href="page1.html">Tab 1</a>
+      <a class="tab-btn tab-two" href="page1.html">Tab 2</a>
+      <a class="tab-btn tab-three" href="page1.html">Tab 3</a>
+      <a class="tab-btn tab-four" href="page1.html">Tab 4</a>
+    </div>
+    <div class="title-card">
+      <h1 style="font-size:26.5px; color:rgb(26, 26, 26); position:relative;
+      left:227px; top:4px; max-width:250px;">WN Translations</h1>
+      <h1 style="font-size:12px; color:rgb(26, 26, 26); position:relative;
+      left:83px; top:10px; max-width:474px;">If You Enjoyed The Re:ZERO Anime, Make Sure To 
+      Check Out Our Unlicensed Web Novel!</h1>
+    </div>
+    <script src="script.js"></script>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQsPN_R2jbdhk5AK50F5G-yOeMtSQiZfHvfkdDbJ88JtF7qvsNbxVlZoR3&s=10" 
+    alt="The Sage's Watchtower" style="width:277px; height:auto; position:relative; 
+    z-index: 1; left:29.5px; top:86px;">
+    <!-- Art by [Rokaroka] ([https://x.com/Ro_ka_ro_ka/status/1922281845015671265/photo/1 /
+    https://x.com/Ro_ka_ro_ka/status/1922281845015671265]) -->
+    <h1 style="font-size:19px; color:rgb(26, 26, 26); position:relative; z-index: 1;
+    left: 100px; top:-85.5px; max-width:151px;">Table of Contents</h1>
+    <p style="font-size:13.5px; color:rgb(26, 26, 26); position:relative; z-index: 1;
+    left: 27.5px; top:48px; max-width:290px;"><b>Critical Note:</b> To clear up any misinformation, 
+    none of the content displayed here is mine. The work here will be linked externally to other 
+    sources of their creators.</p>
+    <p style="font-size:13.5px; color:rgb(26, 26, 26); position:relative; z-index: 1;
+    left: 24.5px; top:48px; max-width:290px;">※　※　※　※　※　※　※　※　※　※　※</p>
+    <p style="font-size:12.5px; color:rgb(26, 26, 26); position:relative; z-index: 1;
+    left: 26.5px; top:48px; max-width:294px;">ALL RIGHTS BELONG TO <b>TAPPEI NAGATSUKI</b>, THE <b>ORIGINAL AUTHOR</b> 
+    OF RE:ZERO STARTING LIFE IN ANOTHER WORLD FROM ZERO, THIS IS A TRANSLATION OF THE <b>FREE</b> 
+    JAPANESE WEB NOVEL INTO ENGLISH!</p>
+    <a href="https://ncode.syosetu.com/n2267be/" style="font-size:11.5px; color:rgb(110, 70, 150);
+    position:relative; z-index: 1; left: 72.5px; top:48px; max-width:50px;"><b>JAPANESE WEB NOVEL SOURCE</b></a>
+    <p style="font-size:13.5px; color:rgb(26, 26, 26); position:relative; z-index: 1;
+    left: 24.5px; top:48px; max-width:290px;">※　※　※　※　※　※　※　※　※　※　※</p>
+    <p style="font-size:13.5px; color:rgb(26, 26, 26); position:relative; z-index: 1;
+    left: 27.5px; top:70px; max-width:290px;"><b>Note:</b> The Arcs are divided into distinct phases. This separation
+    is not done by the author, but by myself of WN Translations. These are not official in any way.</p>
+    <hr style="width: 43.6%; border: 0; border-top: 1.5px solid rgba(0, 0, 0, 0.25); margin-left: 0; margin-right: 0; 
+    position:relative; z-index: 1; left: 25px; top: 73px;">
+    <h1 style="font-size:19px; color:rgb(26, 26, 26); position:relative; z-index: 1;
+    left: 38.5px; top:70.5px; max-width:261px;">Arc 1 - A Tumultuous First Day</h1>
+    <ul style="font-size:13.5px; list-style-type: none; padding-left: 0; margin: 0;
+    display: flex; flex-direction: column; gap: 4px; 
+    position: relative; left: 25px; top: 105.5px;">
+      <li>
+        <a class="contents-link" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Prologue: The Residual Heat of the Beginning</b></a>
+      </li>
+      <li>
+        <a class="contents-link2" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 1: Unusable Ridged 10</b></a>
+      </li>
+      <li>
+        <a class="contents-link3" href="page2.html" style="position: relative;
+      z-index: 1; max-width:300px;"><b>Chapter 2: "Don't Get Carried Away," Said God</b></a>
+      </li>
+      <li>
+        <a class="contents-link4" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 3: First Encounter With Magic</b></a>
+      </li>
+      <li>
+        <a class="contents-link5" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 4: Compensation for a Lap Pillow</b></a>
+      </li>
+      <li>
+        <a class="contents-link6" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 5: Your Name</b></a>
+      </li>
+      <li>
+        <a class="contents-link7" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 6: End of the Beginning</b></a>
+      </li>
+      <li>
+        <a class="contents-link8" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 7: An Incomprehensible Reunion</b></a>
+      </li>
+      <li>
+        <a class="contents-link9" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 8: The Taste of Bitter Alcohol</b></a>
+      </li>
+      <li>
+        <a class="contents-link10" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 9: Trump Card</b></a>
+      </li>
+      <li>
+        <a class="contents-link11" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 10: The Consequence for Loose Lips</b></a>
+      </li>
+      <li>
+        <a class="contents-link12" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 11: A Struggle Too Late</b></a>
+      </li>
+      <li>
+        <a class="contents-link13" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 12: Reunion With The Witch</b></a>
+      </li>
+      <li>
+        <a class="contents-link14" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 13: Ending and Beginning</b></a>
+      </li>
+      <li>
+        <a class="contents-link15" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 14: Fourth Time's the Charm</b></a>
+      </li>
+      <li>
+        <a class="contents-link16" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 15: Because He is the Sword Saint</b></a>
+      </li>
+      <li>
+        <a class="contents-link17" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 16: Negotiation in the Slums</b></a>
+      </li>
+      <li>
+        <a class="contents-link18" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 17: Negotiation in the Loot House</b></a>
+      </li>
+      <li>
+        <a class="contents-link19" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 18: Battle in the Loot House</b></a>
+      </li>
+      <li>
+        <a class="contents-link20" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 19: A Spiritual Arts User's Battle</b></a>
+      </li>
+      <li>
+        <a class="contents-link21" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 20: The Gang's All Here</b></a>
+      </li>
+      <li>
+        <a class="contents-link22" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 21: The Power of the Sword Saint</b></a>
+      </li>
+      <li>
+        <a class="contents-link23" href="page2.html" style="position: relative;
+      z-index: 1; max-width: 282px;"><b>Chapter 22: Starting Life in Another World from Zero</b></a>
+      </li>
+      <li>
+        <a class="contents-link24" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Interlude: The Moon is Watching</b></a>
+      </li>
+    </ul>
+    <hr style="width: 43.6%; border: 0; border-top: 1.5px solid rgba(0, 0, 0, 0.25); margin-left: 0; margin-right: 0; 
+    position:relative; z-index: 1; left: 25px; top: 113px;">
+    <h1 style="font-size:19px; color:rgb(26, 26, 26); position:relative; z-index: 1;
+    left: 58.5px; top:110.5px; max-width:261px;">Arc 2 - The Chaotic Week</h1>
+    <ul style="font-size:13.5px; list-style-type: none; padding-left: 0; margin: 0;
+    display: flex; flex-direction: column; gap: 4px; 
+    position: relative; left: 25px; top: 145.5px;">
+    <li>
+      <a class="contents-link25" href="page2.html" style="position: relative;
+      z-index: 1; max-width: 282px;"><b>Chapter 1: The Unfamiliar Ceiling, The Endless Hallway</b></a>
+    </li>
+    <li>
+      <a class="contents-link26" href="page2.html" style="position: relative;
+      z-index: 1; max-width: 282px;"><b>Chapter 2: The Keeper of the Forbidden Library and the Twin Maids</b></a>
+    </li>
+    <li>
+      <a class="contents-link27" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 3: I Can't Be a Bride</b></a>
+    </li>
+    <li>
+      <a class="contents-link28" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 4: Boot Camp in Another World</b></a>
+    </li>
+    <li>
+      <a class="contents-link29" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 5: Awareness of Emotions</b></a>
+    </li>
+    <li>
+      <a class="contents-link30" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 6: The Return of the Lord</b></a>
+    </li>
+    <li>
+      <a class="contents-link31" href="page2.html" style="position: relative;
+      z-index: 1; max-width: 282px;"><b>Chapter 7: The Harmonious Get-Together at Roswaal Manor</b></a>
+    </li>
+    <li>
+      <a class="contents-link32" href="page2.html" style="position: relative;
+      z-index: 1; max-width: 282px;"><b>Chapter 8: The Situation of the Country and That Girl's Circumstances</b></a>
+    </li>
+    <li>
+      <a class="contents-link33" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 9: The Fruits of Dying Thrice</b></a>
+    </li>
+    <li>
+      <a class="contents-link34" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 10: A Two-Faced Negotiation</b></a>
+    </li>
+    <li>
+      <a class="contents-link35" href="page2.html" style="position: relative;
+      z-index: 1; max-width: 282px;"><b>Chapter 11: The Harmonious Post-Meal Get-Together</b></a>
+    </li>
+    <li>
+      <a class="contents-link36" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 12: The Compatible Yet Incompatible Duo</b></a>
+    </li>
+    <li>
+      <a class="contents-link37" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 13: The Promised Morning is Far Away</b></a>
+    </li>
+    <li>
+      <a class="contents-link38" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 14: Declaration of Rebellion</b></a>
+    </li>
+    <li>
+      <a class="contents-link39" href="page2.html" style="position: relative;
+      z-index: 1; max-width: 282px;"><b>Chapter 15: The Second Misjudgement and a Betrayal of Expectations</b></a>
+    </li>
+    <li>
+      <a class="contents-link40" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 16: The Confusion of the Second Loop</b></a>
+    </li>
+    <li>
+      <a class="contents-link41" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 17: The Sound of Chains</b></a>
+    </li>
+    <li>
+      <a class="contents-link42" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 18: The Third Reunion</b></a>
+    </li>
+    <li>
+      <a class="contents-link43" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 19: The Results of Reading and Writing</b></a>
+    </li>
+    <li>
+      <a class="contents-link44" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 20: Alone and Helpless at Twilight</b></a>
+    </li>
+    <li>
+      <a class="contents-link45" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 21: Demonic Tag at Twilight</b></a>
+    </li>
+    <li>
+      <a class="contents-link46" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 22: Inexpressible Words</b></a>
+    </li>
+    <li>
+      <a class="contents-link47" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 23: Temporary Contract</b></a>
+    </li>
+    <li>
+      <a class="contents-link48" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 24: The Eagerly Awaited Morning</b></a>
+    </li>
+    <li>
+      <a class="contents-link49" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 25: The Grave, Immortal Resentment</b></a>
+    </li>
+    <li>
+      <a class="contents-link50" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 26: A Third Option</b></a>
+    </li>
+    <li>
+      <a class="contents-link51" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 27: The Fangs that Struggle for Life</b></a>
+    </li>
+    <li>
+      <a class="contents-link52" href="page2.html" style="position: relative;
+      z-index: 1;"><b>Chapter 28: Confession and Determination</b></a>
+    </li>
+    </ul>
+    <hr style="width: 43.6%; border: 0; border-top: 1.5px solid rgba(0, 0, 0, 0.25); margin-left: 0; margin-right: 0; 
+    position:relative; z-index: 1; left: 25px; top: 153px;">
+    <h1 style="font-size:19px; color:rgb(26, 26, 26); position:relative; z-index: 1;
+    left: 23.5px; top:150.5px;">Arc 3 - Return to the Royal Capital</h1>
+    <div class="panel-one"></div>
+    <style>
+    .panel-one {
+    background-color: rgba(255, 255, 255, 0.7);
+    width: 320px;
+    height: 3000px;
+    box-sizing: border-box;
+    position: absolute;
+    z-index: 0;
+    top: 140px;
+    left: 8px;
+      }
+    </style>
+  </body>
+</html>
